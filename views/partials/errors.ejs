@@ -1,0 +1,10 @@
+<% if (locals.errors && errors.length > 0) { %>
+  <div class="error-box" role="alert" aria-live="polite">
+    <p class="error-title">Please check the following:</p>
+    <ul>
+      <% errors.forEach(function(error) { %>
+        <li><%= error.msg %></li>
+      <% }); %>
+    </ul>
+  </div>
+<% } %>
